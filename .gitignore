@@ -12,33 +12,25 @@ __pycache__/
 venv/
 .env
 
-# Model checkpoints & binary artifacts
-*.pth
-*.pt
-*.ckpt
-*.pkl
-*.npz
-*.npz.*
-*.h5
-*.onnx
+# Keep model weights + 202107.xlsx tracked
 
-# Large data
-*.parquet
-*.feather
-*.arrow
-*.hdf5
-*.xlsx
-*.xls
+# Still skip archives / huge binary formats
 *.zip
 *.rar
 *.7z
 *.tar
 *.tar.gz
+*.parquet
+*.feather
+*.arrow
+*.hdf5
+*.h5
+*.onnx
+*.npz
+*.npz.*
 
-# Jupyter
+# Jupyter / IDE
 .ipynb_checkpoints/
-
-# IDE
 .idea/
 .vscode/
 *.swp
