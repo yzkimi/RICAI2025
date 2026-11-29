@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+._*
+**/._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Model checkpoints & binary artifacts
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npz
+*.npz.*
+*.h5
+*.onnx
+
+# Large data
+*.parquet
+*.feather
+*.arrow
+*.hdf5
+*.xlsx
+*.xls
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
